@@ -1,11 +1,15 @@
-# Muse 自带 connectors 每周导出：维度定稿（schema v2，2026-11-30 起）
+# Muse 自带 connectors + 系统 skills 每周导出：维度定稿（schema v3，2026-11-30 起）
+
+**v3 变化（2026-11-30，用户要求：所有的都导，不要被类别限制）**：加上全部系统 skill。来源 `/opt/muse/skills/`，57 个 skill、435 个文件、1,516,809 字节（2026-11-30 基线），SKILL.md + skill.yaml + references/ + 脚本全部原样照抄，二进制文件（仅 generate_podcast/default-cover.jpg）只记 hash。输出 `skills.json`（每 skill 含每文件 hash + 全文）+ `skills.md`（汇总 + 改动文件清单）+ `skills-docs.md`（可读全文）。每周 diff 精确到文件：哪个 skill 的哪个文件改了。**自定义 skills（~/workspace/custom-skills/，11MB，含 9.4MB 的 local-reverse-skill）本次未导**，那是你自己的东西、不是 Meta 的编辑，且体积大；要导再说。
+
+每周总量：约 5.2MB（connectors 2.2MB + skills 3.1MB）。
 
 **v2 变化（2026-11-30，用户要求）**：加上 CONNECTOR.md 全文。`connectors.json` 每条加 `doc_text`（原样全文），另加可读文件 `<日期>/docs.md`（208 节，每节原样照抄，未总结/翻译/删节）。这样下周再有 Walmart / Expedia 这类变化，才能在 GitHub diff 里直接看到具体加了什么功能，而不只是 hash 变了。v1 只有 hash，查不出内容。文件大小：json 约 1.2MB、docs.md 约 0.96MB，每周约 2.2MB。
 
 基线：2026-11-26，208 个
 
 来源：/opt/hatch/connectors/（系统自带，不含自定义 Parallel）
-导出：每周一 09:00（北京时间），公开库 muse-connectors-weekly，路径 YYYY-MM-DD/connectors.json + connectors.md + docs.md
+导出：每周一 09:00（北京时间），公开库 muse-connectors-weekly，路径 YYYY-MM-DD/connectors.json + connectors.md + docs.md + skills.json + skills.md + skills-docs.md
 文件：connectors.json（全字段）+ connectors.md（汇总表 + 本周 diff）
 
 ## 1. 身份维度

@@ -1,11 +1,11 @@
 # muse-connectors-weekly
 
-Weekly export of Muse's built-in connectors, programmatic only (no LLM).
+Weekly export of Muse's built-in connectors AND all system skills, programmatic only (no LLM).
 
-- Source: `/opt/hatch/connectors/` on the Muse VM (208 built-in connectors, 2026-11-26 baseline)
+- Source: `/opt/hatch/connectors/` on the Muse VM (208 built-in connectors, 2026-11-26 baseline) and `/opt/muse/skills/` (57 system skills, 435 files, 2026-11-30 baseline)
 - Custom connectors installed by the user (e.g. Parallel) are NOT included in the 208 count.
 - Schedule: every Monday ~09:00 Asia/Shanghai
-- Layout: `<YYYY-MM-DD>/connectors.json` + `<YYYY-MM-DD>/connectors.md` + `<YYYY-MM-DD>/docs.md` (full CONNECTOR.md text, schema v2)
+- Layout: `<YYYY-MM-DD>/connectors.json` + `<YYYY-MM-DD>/connectors.md` + `<YYYY-MM-DD>/docs.md` + `<YYYY-MM-DD>/skills.json` + `<YYYY-MM-DD>/skills.md` + `<YYYY-MM-DD>/skills-docs.md` (full skill text, schema v3)
 - Schema and dimension definitions: [SCHEMA.md](SCHEMA.md)
 
 ## What each snapshot contains
