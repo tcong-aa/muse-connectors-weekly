@@ -1,6 +1,6 @@
 # Muse 自带 connectors（208 个）
 
-快照日期：2026-11-30 ｜ 来源：/opt/hatch/connectors/ ｜ 不含自定义 Parallel ｜ schema v1（纯程序导出，无 LLM）
+快照日期：2026-11-30 ｜ 来源：/opt/hatch/connectors/ ｜ 不含自定义 Parallel ｜ schema v2（纯程序导出，无 LLM）
 
 本周 diff：新增 0、删除 0、变化 3
 

@@ -5,12 +5,12 @@ Weekly export of Muse's built-in connectors, programmatic only (no LLM).
 - Source: `/opt/hatch/connectors/` on the Muse VM (208 built-in connectors, 2026-11-26 baseline)
 - Custom connectors installed by the user (e.g. Parallel) are NOT included in the 208 count.
 - Schedule: every Monday ~09:00 Asia/Shanghai
-- Layout: `<YYYY-MM-DD>/connectors.json` + `<YYYY-MM-DD>/connectors.md`
+- Layout: `<YYYY-MM-DD>/connectors.json` + `<YYYY-MM-DD>/connectors.md` + `<YYYY-MM-DD>/docs.md` (full CONNECTOR.md text, schema v2)
 - Schema and dimension definitions: [SCHEMA.md](SCHEMA.md)
 
 ## What each snapshot contains
 
-Per connector: id, title, description (verbatim), aliases, category, provenance,
+Per connector: id, title, description (verbatim), aliases, category, provenance, doc_text (full CONNECTOR.md, verbatim),
 require_auth, auth_method, auth_provider, cli_binary, mcp_resource_url/host,
 visible_in_settings, confidential_vm, include_in_prompt, has_onboarding/sync/features/multi_account/domain,
 has_manifest, has_references, doc_bytes, doc_sha256.

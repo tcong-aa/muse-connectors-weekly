@@ -1,7 +1,11 @@
-# Muse 自带 connectors 每周导出：维度定稿（2026-11-26 基线，208 个）
+# Muse 自带 connectors 每周导出：维度定稿（schema v2，2026-11-30 起）
+
+**v2 变化（2026-11-30，用户要求）**：加上 CONNECTOR.md 全文。`connectors.json` 每条加 `doc_text`（原样全文），另加可读文件 `<日期>/docs.md`（208 节，每节原样照抄，未总结/翻译/删节）。这样下周再有 Walmart / Expedia 这类变化，才能在 GitHub diff 里直接看到具体加了什么功能，而不只是 hash 变了。v1 只有 hash，查不出内容。文件大小：json 约 1.2MB、docs.md 约 0.96MB，每周约 2.2MB。
+
+基线：2026-11-26，208 个
 
 来源：/opt/hatch/connectors/（系统自带，不含自定义 Parallel）
-导出：每周一 09:00（北京时间），公开库 muse-connectors-weekly，路径 YYYY-MM-DD/connectors.json + connectors.md
+导出：每周一 09:00（北京时间），公开库 muse-connectors-weekly，路径 YYYY-MM-DD/connectors.json + connectors.md + docs.md
 文件：connectors.json（全字段）+ connectors.md（汇总表 + 本周 diff）
 
 ## 1. 身份维度
@@ -69,6 +73,7 @@
 | has_references | 有无 references/ 目录 | 有 16 个 |
 | doc_bytes | CONNECTOR.md 字节数 | 最小 530、中位 1980、最大 33562，总计 973,101 |
 | doc_sha256 | CONNECTOR.md 的 sha256 | 用于周间 diff：hash 变了 = 文档改了 |
+| doc_text | CONNECTOR.md 全文（v2 新增） | 原样照抄，json 里每条一个字段；另见 `<日期>/docs.md` 可读版 |
 | doc_path | 固定 | /opt/hatch/connectors/<id>/CONNECTOR.md |
 
 ## 7. 快照 / Diff 维度（每周文件头 + diff 段）
